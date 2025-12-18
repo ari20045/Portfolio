@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.1/css/all.css">
+    <script src="https://kit.fontawesome.com/76f16a666d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    <div class="container">
+       <nav>
+            <img src="images/logo.png" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+       </nav>
+       <div class="header-text">
+        <p>Web Developer</p>
+        <h1>Hi,I'm <span>Aritra </span><br> From Tarakeswar</h1>
+       </div> 
+    </div>
+
+</div>
+
+<div>
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user.png" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About me</h1>
+                    <p>I’m Aritra Adak — a passionate tech enthusiast in my final year of B.Tech.
+                    Born and brought up in Tarakeswar .I’ve nurtured a strong curiosity for
+                    technology and a drive to explore new tools, concepts, and innovations.
+                    Fluent in English, Hindi, Bengali. I thrive in connecting with diverse people
+                    and cultures.
+                    </p>
+                    
+                    <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+                    <p class="tab-links"onclick="opentab('Projects & Internships')">Projects & Internships</p>
+                    <p class="tab-links"onclick="opentab('Education')">Education</p>
+                   </div> 
+                   <div class="tab-contents active-tab" id="Skills">
+                    <ul>
+                        <li><span>Java,Python</span><br>enthusiast</li>
+                        <li><span>Web Developer</span><br>Web app Development</li>
+                        <li><span>UI/UX</span><br>Designing Web/App interface</li>
+                    </ul>
+                   </div>
+                   <div class="tab-contents" id="Projects & Internships">
+                    <ul>
+                        <li><span>Personal Portfolio Website</span><br>Built a personal portfolio website<br>using React js,Java Script
+and Tailwind CSS.</li>
+                        <li><span>IBM SB Data Analytics Summer Program 2025</span><br>Been a part of Data Analytics Summer Program virtual<br>
+Internship conducted by IBM SkillsBuild (CSRBOX).</li>
+                        <li><span>Salesforce Intern (May 2025 - Aug 2025)</span><br>Completed the Salesforce Developer with Agent Blazer<br>
+Champion Program, conducted by Smartbridge.</li>
+                    </ul>
+                   </div>
+                   <div class="tab-contents" id="Education">
+                    <ul>
+                        <li><span>2022-present</span><br>Btech in Computer Science and Business Systems<br>from Academy Of technology</li>
+                        <li><span>2020 - 2022</span><br>Higher Secondary Education (Science)<br>from Tarakeswar High school(hs),Tarakeswar</li>
+                    </ul>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Certificates Section -->
+<div id="certificates" class="certificates-section">
+  <div class="container">
+    <h1 class="sub-title">My Certificates</h1>
+    <div class="certificates-list">
+      <div class="certificate-card">
+        <h2>Salesforce Developer</h2>
+        <p>Smartbridge,Apex</p>
+        <a href="images/certificate_1.pdf" target="_blank">View Certificate</a>
+      </div>
+
+      <div class="certificate-card">
+        <h2>IBM SkillsBuild Project</h2>
+        <p>CSRBOX,Data Analytics</p>
+        <a href="images/certificate_2.pdf" target="_blank">View Certificate</a>
+      </div>
+
+      <div class="certificate-card">
+        <h2>UI/UX Design</h2>
+        <p>Design Thinking & Figma</p>
+        <a href="images/Certificate-3.pdf" target="_blank">View Certificate</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Design</h2>
+                <p>creating functional, visually appealing, and user-friendly websites that solve problems <br>and guide users, focusing on clarity, simplicity, and strategy across devices</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div>
+                <i class="fa-solid fa-crop"></i>
+                <h2>UI/UX Design</h2>
+                <p>blending art and function to solve user problems intuitively</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div>
+                <i class="fa-brands fa-app-store-ios"></i>
+                <h2>App Design</h2>
+                <p>creating intuitive, visually consistent, and responsive user experiences that help users achieve their goals with ease</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/work-1.png" alt="">
+                <div class="layer">
+                    <h3>Social Media App</h3>
+                    <p>The app connects you to the talented people around the world.
+                        Download it from play store.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/w2.jpg" alt="">
+                <div class="layer">
+                    <h3>Music App</h3>
+                    <p>Your soundtrack to life, at your fingertips.
+                    Where words fail, music speaks.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/w3.png" alt="">
+                <div class="layer">
+                    <h3>Online shopping App</h3>
+                    <p>"Shop from anywhere, anytime – the mall is in your pocket."</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">see more</a>
+    </div>
+</div>
+
+
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact me</h1>
+                <p><i class="fa-solid fa-envelope"></i> adakaritra2004@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i> 8348625998</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1HqhqxD49c/"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://x.com/AritraAdak9"><i class="fa-brands fa-twitter-square"></i></a>
+                    <a href="https://www.instagram.com/ari_the_photographylover?igsh=MTA2ODJpejU5MWtkNg=="><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/aritra-adak?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="images/My_cv.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2025. Made with <i class="fa-regular fa-heart"></i> by Aritra.All rights reserved</p>
+    </div>
+</div>
+
+
+
+<script>
+    var tablinks=document.getElementsByClassName("tab-links");
+    var tabcontents=document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link")
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab")
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+<script>
+    var sidemenu=document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemenu.style.right="0";
+    }
+
+    function closemenu(){
+        sidemenu.style.right="-200px";
+    }
+
+</script>
+
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbzGSGynJNgZ_ZvFsV3VzbnButUw6YDiPxff8mSuNfd0hL91UTNrONt1vttL6a8U5VJA/exec'
+  const form = document.forms['submit-to-google-sheet']
+    const msg=document.getElementById("msg")
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML="Message sent successfully"
+        setTimeout(function(){
+            msg.innerHTML= ""
+        },5000)
+        form.reset()
+    })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+
+</body>
+</html>
